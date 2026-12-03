@@ -13,3 +13,14 @@ https://colab.research.google.com/drive/1ltvhswLRuRPC6I-SXFyMcy1VztJEnc4O?usp=sh
 
 rnn, lstm , gru, bi directional
 https://colab.research.google.com/drive/13p2tZ_egcjReggMpG72V713cm3ew5ikW?usp=sharing
+
+
+alexnet
+https://colab.research.google.com/drive/16x-6ZD_5f8yy1ncJrv0EFBKsmsseWw-w?usp=sharing
+
+vgg 16
+https://colab.research.google.com/drive/1lcMLA478txdK-gp-KN_TxyUaf0szWYRA?usp=sharing
+
+
+resnet
+https://colab.research.google.com/drive/1Dkx6-FYAPVG8_ozSrdRD4cQ_jaEqRbuj?usp=sharing

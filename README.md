@@ -24,3 +24,9 @@ https://colab.research.google.com/drive/1lcMLA478txdK-gp-KN_TxyUaf0szWYRA?usp=sh
 
 resnet
 https://colab.research.google.com/drive/1Dkx6-FYAPVG8_ozSrdRD4cQ_jaEqRbuj?usp=sharing
+
+
+gan pret
+https://colab.research.google.com/drive/1uxjHTL-DRLDC3UJQ_qFsGMxuwhRnuVWU?usp=sharing
+
+

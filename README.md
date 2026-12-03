@@ -29,6 +29,8 @@ https://colab.research.google.com/drive/1Dkx6-FYAPVG8_ozSrdRD4cQ_jaEqRbuj?usp=sh
 gan pret
 https://colab.research.google.com/drive/1uxjHTL-DRLDC3UJQ_qFsGMxuwhRnuVWU?usp=sharing
 
+gann
+https://colab.research.google.com/drive/1MTvoZZ3zKWuj-w6zb8LtaZLihEDafN3X?usp=sharing
 
 Instructions for Deep Learning Practical Examination
 Dear Students,
